@@ -1,6 +1,6 @@
 Welcome to the pl2_rus ( pl/2 rainbow - programming language for education ) wiki!
 
-Sorry, main documentation language for this project - Russian. But it won't prevent you to make the translation into any language.
+Sorry, main documentation language for this project - Russian. But it won't prevent you to make the translation into any language. For examle, use http://www.translate.ru/
 
 English LiveJournal community [http://pl2-en.livejournal.com/](http://pl2-en.livejournal.com/)
 
