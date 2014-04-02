@@ -1,1 +1,9 @@
-Welcome to the pl2_rus wiki!
+Welcome to the pl2_rus ( pl/2 rainbow - programming language for education ) wiki! Sorry, main documentation language for this project - Russion
+
+English LiveJournal community [http://pl2-en.livejournal.com/](http://pl2-en.livejournal.com/)
+
+Сообщество ЖЖ на русском [http://pl2-rainbow.livejournal.com/](http://pl2-rainbow.livejournal.com/)
+
+Учебный язык программирования, который в данном проекте называется "PL/2 Радуга", предполагает смешение двух подходов:
+1. смешение возможностей всех разновидностей программирования - с целью демонстрации подходов при решении задач
+2. поддержка иерархии национальных языков - для реализации возможности показать программирование детям любой национальности
