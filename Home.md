@@ -2,7 +2,9 @@ Welcome to the pl2_rus ( pl/2 rainbow - programming language for education ) wik
 
 Sorry, main documentation language for this project - Russian. But it won't prevent you to make the translation into any language. For example, use http://www.online-translator.com/
 
-English LiveJournal community [http://pl2-en.livejournal.com/](http://pl2-en.livejournal.com/)
+English LiveJournal community [http://pl2-en.livejournal.com/](http://pl2-en.livejournal.com/).
+
+Translation from language to language support http://github.com/palexisru/pl2_intrnational/wiki/Home/
 
 Сообщество ЖЖ на русском [http://pl2-rainbow.livejournal.com/](http://pl2-rainbow.livejournal.com/)
 
