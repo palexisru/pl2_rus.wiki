@@ -4,7 +4,7 @@ Sorry, main documentation language for this project - Russian. But it won't prev
 
 English LiveJournal community [http://pl2-en.livejournal.com/](http://pl2-en.livejournal.com/).
 
-Translation from language to language support http://github.com/palexisru/pl2_intrnational/wiki/Home/
+Translation from language to language support http://github.com/palexisru/pl2_international/wiki/
 
 Сообщество ЖЖ на русском [http://pl2-rainbow.livejournal.com/](http://pl2-rainbow.livejournal.com/)
 
