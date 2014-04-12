@@ -1,6 +1,6 @@
 ## PL/2 Tutorial
 
-# File structure
+### File structure
 File is a simple text file (with pl2 extension)  
 The program section begins from the **meta** tag at first position of line, and ends with **/meta** tag at first position of line.
 
@@ -15,10 +15,11 @@ where type are
     game - PL/2 script  
 name: name="&lt;name&gt;"  
 
-# PL/2 source format
+### PL/2 source format
 Every structure indent have 4 space  
 Continue operator to next line - 3 or more space from block start position
-# Hallo world
+
+### Hallo world
 \ - indentefier comment start and end simbol  
 // - to end of line comment  
 /* ... */ - block comment 
