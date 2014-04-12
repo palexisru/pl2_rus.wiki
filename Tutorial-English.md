@@ -1,7 +1,7 @@
 ## PL/2 Tutorial
 
 ### File structure
-File is a simple text file (with pl2 extension)  
+File is a simple text file (with **.pl2** extension)  
 
 The program section begins from the **meta** tag at first position of line, and ends with **/meta** tag at first position of line.
 
