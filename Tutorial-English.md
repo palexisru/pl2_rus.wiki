@@ -31,7 +31,7 @@ Continue operator to next line - 3 or more space from block start position
         using user.OS.IO; // using OS Console interface
 
         program \ static Main() method in Default class from default interface \
-           (String arguments \execution time command line parameters\ [])
+           (String arguments[] \execution time command line parameters\ )
         {&
             Console.write_line("Hallo, world!");
         &}
