@@ -1,2 +1,2 @@
-## Questions&Answers list.
-
+## Questions & Answers list.
+See also [[Discussion]]
