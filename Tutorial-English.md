@@ -1,6 +1,5 @@
 ## PL/2 Tutorial
-PL/2 is a programming tutorial language with native language preprocessing support.  
-See [international](https://github.com/palexisru/pl2_international) project for more
+PL/2 is a programming tutorial language with native language preprocessing support. See [international](https://github.com/palexisru/pl2_international) project for more.
 
 ### File structure
 File is a simple text file (with **.pl2** extension)  
