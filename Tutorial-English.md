@@ -26,8 +26,8 @@ Continue operator to next line - 3 or more space from block start position
 ### Hallo world
 \\\\ - indentefier comment start and end simbol  
 // - to end of line comment  
-/* ... */ - block comment  
-if keyword **program** used, code plase in default.Default.Main() static method 
+/* ... \*/ - block comment  
+if keyword **program** used, code plase in **default.Default.Main()** static method 
 
     meta source="pl2" name="example2"
         using user.OS.IO; // using OS Console interface
