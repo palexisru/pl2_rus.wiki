@@ -1,4 +1,6 @@
 ## PL/2 Tutorial
+PL/2 is a programming tutorial language with native language preprocessing support.  
+See [international](https://github.com/palexisru/pl2_international) project for more
 
 ### File structure
 File is a simple text file (with **.pl2** extension)  
@@ -26,6 +28,7 @@ Continue operator to next line - 3 or more space from block start position
 \ - indentefier comment start and end simbol  
 // - to end of line comment  
 /* ... */ - block comment  
+if keyword **program** used, code plase in default.Default.Main() static method 
 
     meta source="pl2" name="example2"
         using user.OS.IO; // using OS Console interface
