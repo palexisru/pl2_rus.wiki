@@ -1,0 +1,33 @@
+## PL/2 Tutorial
+
+# File structure
+File is a simple text file (with pl2 extension)  
+The program section begins from the **meta** tag at first position of line, and ends with **/meta** tag at first position of line.
+
+**meta** keyword have a attribute:    
+source: source="&lt;type&gt;"  
+where type are  
+    pl2 - PL/2 source code  
+    text - text as a strings with system line breaks  
+    form - forms definition  
+    html - HTML source  
+    sql - SQL source instructions  
+    game - PL/2 script  
+name: name="&lt;name&gt;"  
+
+# PL/2 source format
+Every structure indent have 4 space  
+Continue operator to next line - 3 or more space from block start position
+# Hallo world
+\ - indentefier comment start and end simbol  
+// - to end of line comment  
+/* ... */ - block comment 
+    meta source="pl2" name="example2"
+        using user.OS.IO; // using OS Console interface
+
+        program \ static Main() method in Default class from default interface \
+           (String arguments \execution time command line parameters\ [])
+        {&
+            Console.write_line("Hallo, world!");
+        &}
+    /meta
