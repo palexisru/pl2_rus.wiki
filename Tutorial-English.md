@@ -6,7 +6,7 @@ File is a simple text file (with **.pl2** extension)
 The program section begins from the **meta** tag at first position of line, and ends with **/meta** tag at first position of line.
 
 **meta** keyword have a attribute:    
-source: **source**="&lt;type&gt;"  
+source: **_source_**="&lt;type&gt;"  
 where type are  
 * **pl2** - PL/2 source code  
 * **text** - text as a strings with system line breaks  
@@ -16,7 +16,7 @@ where type are
 * **game** - PL/2 script  
 
 name: **name**="&lt;section_name&gt;"  
-where **section_name** - indentifier for access to section text fromsource code
+where **_section_name_** - indentifier for access to section text from source code
 
 ### PL/2 source format
 Every structure indent have 4 space  
