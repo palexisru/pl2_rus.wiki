@@ -6,8 +6,8 @@ File is a simple text file (with **.pl2** extension)
 The program section begins from the **meta** tag at first position of line, and ends with **/meta** tag at first position of line.
 
 **meta** keyword have a attribute:    
-source: **_source_**="&lt;type&gt;"  
-where type are  
+source: **source**="&lt;type&gt;"  
+where **_type_** are  
 * **pl2** - PL/2 source code  
 * **text** - text as a strings with system line breaks  
 * **form** - forms definition  
