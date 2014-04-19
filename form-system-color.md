@@ -1,4 +1,4 @@
-Цвет формы задается в виде атрибута colors в объекте формы, раздела
+Цвет [[формы|file meta form]] задается в виде атрибута **colors** в объекте [[формы|file meta form]], [[раздела|form panel]]
 
     colors=WBB, WRRGG, WWRRG, WBB, BB 
 
