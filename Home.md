@@ -6,7 +6,7 @@ Translation from national language to language support http://github.com/palexis
 
 Sorry, main documentation language for this project - Russian. But it won't prevent you to make the translation into any language. For example, use http://www.online-translator.com/
 
-Предварительное описание языка [Хабрахабр http://habrahabr.ru/post/219419/](http://habrahabr.ru/post/219419/)  
+Предварительное описание языка на Хабрахабре [http://habrahabr.ru/post/219419/](http://habrahabr.ru/post/219419/)  
 Сообщество ЖЖ на русском [http://pl2-rainbow.livejournal.com/](http://pl2-rainbow.livejournal.com/)
 
 Учебный язык программирования, который в данном проекте называется "PL/2 Радуга", предполагает смешение двух подходов:
