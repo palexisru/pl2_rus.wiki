@@ -1,4 +1,4 @@
-Welcome to the pl2_rus ( pl/2 rainbow - programming language for education ) wiki!
+Welcome to the pl2_rus ( PL/2 Rainbow - programming language for education ) wiki!
 
 [[PL/2 introduction|Tutorial]]. [[Discussion list]]. English LiveJournal community [http://pl2-en.livejournal.com/](http://pl2-en.livejournal.com/). 
 
