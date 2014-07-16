@@ -13,8 +13,8 @@ where **_type_** are
 * **[[text|file meta text]]** - text as a strings with system line breaks  
 * **[[form|file meta form]]** - forms definition  
 * **[[menu|file meta menu]]** - menu description  
-* **[[menu|file meta table]]** - table like data  
-* **[[menu|file meta tree]]** - data with hierarhy  
+* **[[table|file meta table]]** - table like data  
+* **[[tree|file meta tree]]** - data with hierarhy  
 * **[[html|file meta html]]** - HTML source  
 * **[[sql|file meta sql]]** - SQL source instructions  
 * **[[game|file meta game]]** - PL/2 script  
