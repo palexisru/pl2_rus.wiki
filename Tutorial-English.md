@@ -4,17 +4,17 @@ PL/2 is a programming tutorial language with native language preprocessing suppo
 ### File structure
 File is a simple text file (with **.pl2** extension)  
 
-The program section begins from the **meta** tag at first position of line, and ends with **/meta** tag at first position of line.
+The program section begins from the **[[meta|file meta]]** tag at first position of line, and ends with **/meta** tag at first position of line.
 
 **meta** keyword have a attribute:    
 source: **source**="&lt;type&gt;"  
 where **_type_** are  
-* **pl2** - PL/2 source code  
-* **text** - text as a strings with system line breaks  
-* **form** - forms definition  
-* **html** - HTML source  
-* **sql** - SQL source instructions  
-* **game** - PL/2 script  
+* **[[pl2|file meta pl2]]** - PL/2 source code  
+* **[[text|file meta text]]** - text as a strings with system line breaks  
+* **[[form|file meta form]]** - forms definition  
+* **[[html|file meta html]]** - HTML source  
+* **[[sql|file meta sql]]** - SQL source instructions  
+* **[[game|file meta game]]** - PL/2 script  
 
 name: **name**="&lt;section_name&gt;"  
 where **_section_name_** - indentifier for access to section text from source code
