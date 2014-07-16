@@ -24,7 +24,7 @@ Every structure indent have 4 space
 Continue operator to next line - 3 or more space from block start position
 
 ### Hallo world
-\\\\ - indentefier comment start and end simbol  
+\\...\\ - indentefier comment start and end simbol  
 // - to end of line comment  
 /* ... \*/ - block comment  
 if keyword **program** used, code plase in **default.Default.Main()** static method 
@@ -32,7 +32,7 @@ if keyword **program** used, code plase in **default.Default.Main()** static met
     meta source="pl2" name="example2"
         using user.OS.IO; // using OS Console interface
 
-        program \ static Main() method in Default class from default interface \
+        program /* static Main() method in Default class from default interface */
            (String arguments[] \execution time command line parameters\ )
         {&
             Console.write_line("Hallo, world!");
