@@ -2,17 +2,17 @@
 
 Интерфейсы [[объектно ориентированного программирования|объектно ориентированное программирование]] включают следующие виды:
 
-**[[logical interface|interface logical]]** - логические элементы
+**[[logical interface|interface mode logical]]** - логические элементы
 
-**[[target interface|interface target]]** - описание целевых функций
+**[[target interface|interface mode target]]** - описание целевых функций
 
-**[[functional interface|interface functional]]** - функциональные связи, конечные автоматы
+**[[functional interface|interface mode functional]]** - функциональные связи, конечные автоматы
 
-**[[session interface|interface session]]** - интерфейсы для хранения текущего состояния
+**[[session interface|interface mode session]]** - интерфейсы для хранения текущего состояния
 
-**[[politic interface|interface politic]]** - описание стратегии
+**[[politic interface|interface mode politic]]** - описание стратегии
 
-**[[control interface|interface control]]** - описание управления
+**[[control interface|interface mode control]]** - описание управления
 
 **exchange interface** - взаимодействие с окружающей средой
 
