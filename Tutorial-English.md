@@ -35,7 +35,7 @@ if keyword **program** used, code plase in **default.Default.Main()** static met
     meta source="pl2" name="example2"
         using user.OS.IO; // using OS Console interface
 
-        program /* static **Main()** method in **Default** class from **default** namespace */
+        program /* static Main() method in Default class from default namespace */
            (String arguments[] \execution time command line parameters\ )
         {&
             Console.write_line("Hallo, world!");
