@@ -15,6 +15,6 @@
 
 **[[this|class method this]]** - текущий объект, может содержать ссылку на [[this.environent|class property environent]] для проверки доступности других классов и методов
 
-**[[class method sender]]** - объект, вызывающий метод
+**[[sender|class method sender]]** - объект, вызывающий метод
 
 При вызове метода класса из другого метода того же класса **[[this|class method this]]** и **[[sender|class method sender]]** совпадают.
