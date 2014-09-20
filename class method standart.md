@@ -17,4 +17,4 @@
 
 **[[sender|class method sender]]** - объект, вызывающий метод
 
-При вызове метода класса из другого метода того же класса **[[this|class method this]]** и **[[sender|class method sender]]** совпадают.
+При вызове метода класса из другого метода того же класса [[this|class method this]] и [[sender|class method sender]] совпадают.
