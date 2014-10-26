@@ -9,4 +9,4 @@
 * [[операторы двоичной арифметики|pl2 operator binary]]
 * [[операторы сопоставления|pl2 operator choice]]
 * [[операторы пунктуации|pl2 operator punctuation]]
-* [[оператор ?|pl2 operator question]]
+* [[оператор ?|pl2 operator question escape]]
