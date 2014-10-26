@@ -1,0 +1,12 @@
+выделяется несколько групп операторов:
+
+* [[операторы данных|pl2 operator data]]
+* [[операторы сравнения|pl2 operator compare]]
+* [[операторы присваивания|pl2 operator assign]]
+* [[арифметические операторы|pl2 operator arithmetic]]
+* [[операторы строковые|pl2 operator string]]
+* [[операторы логические|pl2 operator logical]]
+* [[операторы двоичной арифметики|pl2 operator binary]]
+* [[операторы сопоставления|pl2 operator choice]]
+* [[операторы пунктуации|pl2 operator punctuation]]
+* [[оператор ?|pl2 operator question]]
