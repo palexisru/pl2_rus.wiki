@@ -1,6 +1,6 @@
 ### Операторы наборов данных
 
-[[операторы|pl2 operator]] [[класса|class]] [[администратора|monitor]] [[объекта|class Object]] [[environment|monitor property environment]]
+[[операторы|pl2 operator]] [[класса|pl2 class]] [[администратора|pl2 monitor]] [[объекта|class Object]] [[environment|pl2 monitor property environment]]
 
     [[new|environment new]] - создание нового объекта  
     [[drop|environment drop]] - удаление объекта  
@@ -14,21 +14,21 @@
 
 управление [[правами|monitor right]] действий объекта над объектами указанного класса или его свойствами/методами
 
-    [[grant|monitor right grand]] += - назначить разрешающие права объекта на класс, экземпляр или свойство
-    [[deny|monitor right deny]] += - назначить запрещающие права объекту на класс,экземпляр или свойство
-    [[revoke|monitor right revoke]] - удалить разрешающие или запрещающие права объекта на класс, экземпляр или свойство
+    [[grant|pl2 monitor right grand]] += - назначить разрешающие права объекта на класс, экземпляр или свойство
+    [[deny|pl2 monitor right deny]] += - назначить запрещающие права объекту на класс,экземпляр или свойство
+    [[revoke|pl2 monitor right revoke]] - удалить разрешающие или запрещающие права объекта на класс, экземпляр или свойство
 
 управление транзакциями и участками с возможностью отказа
 
-    transaction{
-        finalize
+    [[transaction]]{
+        [[finalize|transaction finalize]]
         {
         }
-        catch
+        [[catch|transaction catch]]
         {
         }
-        {
-            throw //  выполнить catch и finalize
-            revoke // отменить все изменения состояния программы, очистить очередь исходящих сигналов и выполнить код finalize
-        }
+        {!
+            [[throw|transaction throw]]; //  выполнить catch и finalize
+            [[revoke|transaction revoke]]; // отменить все изменения состояния программы, очистить очередь исходящих сигналов и выполнить код finalize
+        !}
     }
