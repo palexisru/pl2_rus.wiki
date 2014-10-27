@@ -31,4 +31,6 @@
         ...
     }
 
-В выражениях можно также использовать [[оператор тернарного выбора|pl2 operator ternar]] **?logical.if(bool : val1 : val2)**, как аналог **if then else**
+В выражениях можно также использовать [[оператор тернарного выбора|pl2 operator ternar]] 
+**?logical.if(bool : val1 : val2)**,
+ как аналог **if then else**
