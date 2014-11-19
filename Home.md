@@ -16,4 +16,4 @@ Sorry, main documentation language for this project - Russian. But it won't prev
 
 Важные элементы:
 
-[[структура файла исходного текста]] программы
+[[структура файла исходного текста|file source]] программы
