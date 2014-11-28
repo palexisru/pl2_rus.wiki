@@ -6,7 +6,7 @@
  
     context context_name
     {@
-        interface interface_name
+        interface Interface_name
         {*
             unit unit_name(parameter_list)
             parameter1_description - описание первого параметра
