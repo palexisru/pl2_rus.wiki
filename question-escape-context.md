@@ -1,7 +1,8 @@
 ### Предопределенные контексты
 
 Предопределенные символы:
-[[pl2 operator question escape |оператор ?]]
+[[оператор ?|pl2 operator question escape]]
+
 Математика
 
 [[?math.pi|escape math pi]]
