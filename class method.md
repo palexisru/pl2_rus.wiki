@@ -12,19 +12,20 @@
 
 тело метода включается в реализации [[класса объектно ориентированного программирования|pl2 class]]
 
-Пример
-    context context_name
-    {@
-        class class_name
-        {*
-            method_type method_name(parameter_list)
-            parameter1_description - описание первого параметра
-            parameter2_description - описание второго параметра
-            parameter3_description - описание третьего параметра
-            ...
-            {&
-                описание последовательности действий
-            &}
-        *}
-    @}
+Пример:
+
+    context context_name  
+    {@  
+        class class_name  
+        {*  
+            method_type method_name(parameter_list)  
+            parameter1_description - описание первого параметра  
+            parameter2_description - описание второго параметра  
+            parameter3_description - описание третьего параметра  
+            ...  
+            {&  
+                описание последовательности действий  
+            &} 
+        *}  
+    @}  
 
