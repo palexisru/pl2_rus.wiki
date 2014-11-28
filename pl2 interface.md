@@ -14,10 +14,10 @@
 
 **[[control interface|interface mode control]]** - описание управления
 
-**exchange interface** - взаимодействие с окружающей средой
+**[[exchange interface|interface mode exchange]]** - взаимодействие с окружающей средой
 
-**[[concurent interface]]** - оценка соответствия с внешними аналогами
+**[[concurent interface|interface mode ]]** - оценка соответствия с внешними аналогами
 
-**[[technology interface]]** - технологические элементы
+**[[technology interface|interface mode ]]** - технологические элементы
 
-Интерфейсы могут включать как обязательные для реализации элементы, так и [[функциональные|interface functional]] и [[логические|interface logical]] детали программ
+Интерфейсы могут включать как обязательные для реализации элементы, так и [[функциональные|interface mode functional]] и [[логические|interface mode logical]] детали программ
