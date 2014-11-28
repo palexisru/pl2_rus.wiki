@@ -5,9 +5,9 @@
 как [[оператор|pl2 operator]] описания предопределенных математических констант и операторов.
 
 Например:  
-[[?logical.if(boolean : value_true : value_false)|question escape logical ternar]] - результатом выражения является первое или второе значение
-   
-[[[question escape context|Другие контексты]]
+[[?logical.if(boolean : value_true : value_false)|question escape logical ternar]] - результатом выражения является первое или второе значение 
+
+[[Другие контексты|question escape context]]
 
     ?math.Pi - описание числа **Пи**, как элемента математических формул  
     ?math.Pi.value - константа сопроцессора - значение числа **Пи**  
