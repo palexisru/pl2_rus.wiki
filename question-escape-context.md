@@ -2,4 +2,4 @@
 
 Математика
 
-[[?math.pi|escape math pi]
+[[?math.pi|escape math pi]]
