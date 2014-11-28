@@ -16,7 +16,7 @@
 
     context context_name  
     {@  
-        class class_name  
+        class Class_name  
         {*  
             method_type method_name(parameter_list)  
             parameter1_description - описание первого параметра  
