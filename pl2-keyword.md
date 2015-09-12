@@ -8,6 +8,8 @@
 
 [[loop|pl2 operator loop]]
 
+[[while|pl2 operator loop]]
+
 [[where|pl2 operator loop]]
 
 [[for|pl2 operator loop]]
@@ -16,10 +18,10 @@
 
 [[from|pl2 operator loop]]
 
-[[decision|pl2 operator if]]
+[[decision|pl2 operator decision]]
 
-[[switch|pl2 operator if]]
+[[switch|pl2 operator decision]]
 
 [[case|pl2 operator switch]]
 
-[[default|pl2 operator switch]]
+[[else|pl2 operator switch]]
