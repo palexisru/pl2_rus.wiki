@@ -7,5 +7,5 @@
 * [[логическое|programming logical]] (SQL, Prolog)
 * [[шаблонное|programming template]]
 * [[объектно-ориентированное|programming object]]
-* [[императивное|programming imperative]] - модульное
+* [[структурное|programming structural]] - модульное императивное
 * [[ассемблерные вставки|programming assemble]] - поддержание наследуемых классов команд ассемблера, сгруппированных по видам команд
