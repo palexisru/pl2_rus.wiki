@@ -3,7 +3,7 @@
 * [[операторы данных|pl2 operator data]]
 * [[операторы сравнения|pl2 operator compare]]
 * [[операторы присваивания|pl2 operator assign]]
-* [[арифметические операторы|pl2 operator arithmetic]]
+* [[арифметические операторы|pl2 operator arithmetics]]
 * [[операторы строковые|pl2 operator string]]
 * [[операторы логические|pl2 operator logical]]
 * [[операторы двоичной арифметики|pl2 operator binary]]
