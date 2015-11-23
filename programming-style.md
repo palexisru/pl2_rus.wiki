@@ -6,6 +6,7 @@
 * [[функциональное|programming functional]]
 * [[логическое|programming logical]] (SQL, Prolog)
 * [[шаблонное|programming template]]
+* нейронные сети
 * [[объектно-ориентированное|programming object]]
 * [[структурное|programming structural]] - модульное императивное
 * [[ассемблерные вставки|programming assemble]] - поддержание наследуемых классов команд ассемблера, сгруппированных по видам команд
