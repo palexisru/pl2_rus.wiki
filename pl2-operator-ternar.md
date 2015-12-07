@@ -1,5 +1,5 @@
 ### Тернарный оператор
-[[оператор|pl2 operator]], результатом выполнения которого является величина, определяемая истинностью первого аргумента типа [[pl2vm.data.primary.Boolean|class domain boolean]]
+[[оператор|pl2 operator]], результатом выполнения которого является величина, определяемая истинностью первого аргумента типа [[Data.Primary.Boolean|data domain boolean]]
 
 **?logical.if(** boolean **:** value_true **::** value_false **)**  
 другая форма записи  
