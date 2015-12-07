@@ -5,7 +5,7 @@
 как [[оператор|pl2 operator]] описания предопределенных математических констант и операторов.
 
 Например:  
-[[?logical.if(boolean : value_true : value_false)|pl2 operator question escape]] - результатом выражения является первое или второе значение 
+[[?logical.if(boolean : value_true : value_false)|pl2 operator ternar]] - результатом выражения является первое или второе значение 
 
 [[Другие контексты|question escape context]]
 
