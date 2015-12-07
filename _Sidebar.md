@@ -1,5 +1,6 @@
 [[Home]]  
 [[PL/2 Радуга|pl2]]  
 [[Discussion list]]  
+[[Tutorial]]  
 [[programming style]]  
 [[file source]]  
