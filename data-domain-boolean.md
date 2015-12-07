@@ -5,4 +5,4 @@
 истина ?bool.true  
 ложь ?bool.false
 
-[[Контекст|pl2 contect]] [[класса|pl2 class]] - **data.primary.Boolean**
+[[Контекст|context]] [[класса|pl2 class]] - **data.primary.Boolean**
