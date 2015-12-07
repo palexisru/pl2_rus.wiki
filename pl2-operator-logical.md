@@ -1,6 +1,6 @@
 ### Операторы логические
 
-[[операторы|pl2 operator]], аргументами и результатом выполнения которых является величина типа [[pl2vm.data.primary.Boolean|class domain boolean]]
+[[операторы|pl2 operator]], аргументами и результатом выполнения которых является величина типа [[data.primary.Boolean|data domain boolean]]
 
     ~ отрицание (NOT)
     && логическое AND (И)
