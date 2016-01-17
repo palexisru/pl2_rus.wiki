@@ -23,7 +23,7 @@ name: **name**="&lt;section_name&gt;"
 where **_section_name_** - indentifier for access to section text from source code
 
 ### PL/2 source format
-Every structure indent have 4 space  
+Every structure [[indent|pl2 syntax indent]] have 4 space  
 Continue operator to next line - 3 or more space from block start position
 
 ### Hallo world
