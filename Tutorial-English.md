@@ -4,20 +4,20 @@
 ### File structure
 File is a simple text file (with **.pl2** extension)  
 
-The program section begins from the **[[meta|file meta]]** tag at first position of line, and ends with **/meta** tag at first position of line.
+The program section begins from the **[[meta|source meta]]** tag at first position of line, and ends with **/meta** tag at first position of line.
 
 **meta** keyword have a attribute:    
 source: **source**="&lt;type&gt;"  
 where **_type_** are  
-* **[[pl2|file meta pl2]]** - PL/2 source code  
-* **[[text|file meta text]]** - text as a strings with system line breaks  
-* **[[form|file meta form]]** - forms definition  
-* **[[menu|file meta menu]]** - menu description  
-* **[[table|file meta table]]** - table like data  
-* **[[tree|file meta tree]]** - data with hierarhy  
-* **[[html|file meta html]]** - HTML source  
-* **[[sql|file meta sql]]** - SQL source instructions  
-* **[[game|file meta game]]** - PL/2 script  
+* **[[pl2|source meta pl2]]** - PL/2 source code  
+* **[[text|source meta text]]** - text as a strings with system line breaks  
+* **[[form|source meta form]]** - forms definition  
+* **[[menu|source meta menu]]** - menu description  
+* **[[table|source meta table]]** - table like data  
+* **[[tree|source meta tree]]** - data with hierarhy  
+* **[[html|source meta html]]** - HTML source  
+* **[[sql|source meta sql]]** - SQL source instructions  
+* **[[game|source meta game]]** - PL/2 script  
 
 name: **name**="&lt;section_name&gt;"  
 where **_section_name_** - indentifier for access to section text from source code
