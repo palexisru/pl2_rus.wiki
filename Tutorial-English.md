@@ -27,7 +27,7 @@ Every structure indent have 4 space
 Continue operator to next line - 3 or more space from block start position
 
 ### Hallo world
-\\...\\ - [[indentifier comment|pl2 comment indentifier]] start and end simbol  
+\\...\\ - [[identifier comment|pl2 comment identifier]] start and end simbol  
 // - to end of line comment  
 /* ... \*/ - block [[comment|pl2 comment]]  
 if keyword **program** used, code plase in **default.Default.Main()** static method 
