@@ -9,4 +9,5 @@
 * [[нейронные сети|programming cognitive]]
 * [[объектно-ориентированное|programming object]]
 * [[структурное|programming structural]] - модульное императивное
+* [[шитый код|programming inline]]
 * [[ассемблерные вставки|programming assemble]] - поддержание наследуемых классов команд ассемблера, сгруппированных по видам команд
