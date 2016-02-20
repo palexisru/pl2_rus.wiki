@@ -1,3 +1,3 @@
 ### Двоичные файлы
 
-Содержат код для выполнения и [[словарей|executive bynary dictionary]]
+Содержат код для выполнения и [[словарей|executive binary dictionary]]
