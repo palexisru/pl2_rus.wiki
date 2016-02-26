@@ -8,7 +8,7 @@ Sorry, main documentation language for this project - Russian. But it won't prev
 
 Предварительное описание языка на Хабрахабре [http://habrahabr.ru/post/219419/](http://habrahabr.ru/post/219419/)  
 Сообщество ЖЖ на русском [http://pl2-rainbow.livejournal.com/](http://pl2-rainbow.livejournal.com/)  
-Группа учебного языка программирования ВКонтакте [https://vk.com/pl2_teacher]
+Группа учебного языка программирования [https://vk.com/pl2_teacher](ВКонтакте) 
 
 Учебный язык программирования, который в данном проекте называется "[[PL/2 Радуга|pl2]]", предполагает смешение двух подходов:
 
