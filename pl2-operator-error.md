@@ -3,16 +3,16 @@
 Последовательность [[операторов|pl2 operator]], содержащих обработку ошибок, заключается в единую транзакцию
 
 transaction{    
-    finalize  
-    {  
-    }
-    catch (int32 [[error_value|code error value]])  
-    {  
-    }  
-    {  
-        throw new error_object(); //  выполнить catch и finalize  
-        revoke // отменить все изменения состояния программы, очистить очередь исходящих сигналов и выполнить код finalize  
-    }  
+&nbsp;&nbsp;finalize  
+&nbsp;&nbsp;{  
+&nbsp;&nbsp;}
+&nbsp;&nbsp;catch (int32 [[error_value|code error value]])  
+&nbsp;&nbsp;{  
+&nbsp;&nbsp;}  
+&nbsp;&nbsp;{  
+&nbsp;&nbsp;&nbsp;&nbsp;throw new error_object(); //  выполнить catch и finalize  
+&nbsp;&nbsp;&nbsp;&nbsp;revoke // отменить все изменения состояния программы, очистить очередь исходящих сигналов и выполнить код finalize  
+&nbsp;&nbsp;}  
 }  
 
 Объект ошибки является наследником системного класс ошибки
