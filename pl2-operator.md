@@ -8,5 +8,6 @@
 * [[операторы логические|pl2 operator logical]]
 * [[операторы двоичной арифметики|pl2 operator binary]]
 * [[операторы сопоставления|pl2 operator choice]]
+* [[операторы обработки ошибки|pl2 operator error]]
 * [[операторы пунктуации|pl2 operator punctuation]]
 * [[оператор ?|pl2 operator question escape]]
