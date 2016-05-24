@@ -6,7 +6,7 @@ transaction{
 &nbsp;&nbsp;finalize  
 &nbsp;&nbsp;{  
 &nbsp;&nbsp;}
-&nbsp;&nbsp;catch (int32 [[error_value|code error value]])  
+&nbsp;&nbsp;catch (int32 [[error_value|class mode domain error]])  
 &nbsp;&nbsp;{  
 &nbsp;&nbsp;}  
 &nbsp;&nbsp;{  
