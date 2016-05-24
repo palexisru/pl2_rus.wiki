@@ -5,12 +5,17 @@
 transaction{    
 &nbsp;&nbsp;finalize  
 &nbsp;&nbsp;{  
-&nbsp;&nbsp;}
+&nbsp;&nbsp;}  
+проверка на ошибку конкретного пользовательского класса  
+&nbsp;&nbsp;catch (System.Error [[error_object|class mode structure]])  
+&nbsp;&nbsp;{  
+&nbsp;&nbsp;}  
+получение системной ошибки  
 &nbsp;&nbsp;catch (int32 [[error_value|class mode domain error]])  
 &nbsp;&nbsp;{  
 &nbsp;&nbsp;}  
 &nbsp;&nbsp;{  
-&nbsp;&nbsp;&nbsp;&nbsp;throw new error_object(); //  выполнить catch и finalize  
+&nbsp;&nbsp;&nbsp;&nbsp;throw new error_object(); //  выполнить catch указанного класса и finalize  
 &nbsp;&nbsp;&nbsp;&nbsp;revoke // отменить все изменения состояния программы, очистить очередь исходящих сигналов и выполнить код finalize  
 &nbsp;&nbsp;}  
 }  
