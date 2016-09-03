@@ -7,6 +7,7 @@
 [[text - многострочный текст |source meta text]],  
 [[form - описание формы|source meta form]],  
 [[menu - описание меню|source meta menu]],  
+[[tex|source meta tex]] - формат описания формул, допускающий обмен с TeX, MathML  
 [[game|source meta game]] - [алгоритмы игр](https://github.com/palexisru/xna_noosphere_rus/wiki/pl2-script) - [[PL/2 script|pl2 script]],  
 [[table|source meta table]] - таблицы - перечисление однообразных данных,  
 [[tree|source meta tree]] - иерархические деревья - иерархические данные однородной структуры,  
