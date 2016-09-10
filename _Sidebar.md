@@ -1,5 +1,5 @@
 [[Home]]  
-[[PL/2 Радуга|pl2]]  
+[[PL/2 Ӧшкамӧшка|pl2]]  
 [[Discussion list]]  
 [[Tutorial]]  
 [[programming style]]  
