@@ -1,16 +1,16 @@
-meta source="menu" name="&lt;имя раздела для обращения из программы&gt;"  
+source mode="menu" name="&lt;имя раздела для обращения из программы&gt;"  
 
 ...
 
-/meta
+/source
 
 Меню содержит [[описания меню|pl2 menu]],[[пункты меню|pl2 menu item]].
 
-Раздел содержится в [[файле исходного текста|file source]] и выделяется ключевым словом [[meta|source meta]]
+Раздел содержится в [[файле исходного текста|file source]] и выделяется ключевым словом [[source]]
 
 пример меню:
 
-    meta source="menu" name="example"
+    source mode="menu" name="example"
         menu actions{ 
             name "actions"; text "Действия"; tag "menu.actions";
             items{
@@ -20,4 +20,4 @@ meta source="menu" name="&lt;имя раздела для обращения и�
         }
 
 
-    /meta
+    /source
