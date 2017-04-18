@@ -1,18 +1,18 @@
 ### Структура файла исходного текста
 
 файл с исходным текстом состоит из произвольного текста (комментарии, описание алгоритма), в который могут включаться [именованные] фрагменты на различных языках программирования:  
-[[pl2|source meta pl2]] - код [[PL/2|pl2]],  
-[[solution - сложное программное решение |source meta solution]],  
-[[package - проект из нескольких исходных файлов |source meta package]],  
-[[text - многострочный текст |source meta text]],  
-[[form - описание формы|source meta form]],  
-[[menu - описание меню|source meta menu]],  
-[[math|source meta math]] - формат описания формул, допускающий обмен с TeX, MathML  
-[[game|source meta game]] - [алгоритмы игр](https://github.com/palexisru/xna_noosphere_rus/wiki/pl2-script) - [[PL/2 script|pl2 script]],  
-[[table|source meta table]] - таблицы - перечисление однообразных данных,  
-[[tree|source meta tree]] - иерархические деревья - иерархические данные однородной структуры,  
-[[sql|source meta sql]],  
-[[html|source meta html]].
+[[pl2|source mode pl2]] - код [[PL/2|pl2]],  
+[[solution - сложное программное решение |source mode solution]],  
+[[package - проект из нескольких исходных файлов |source mode package]],  
+[[text - многострочный текст |source mode text]],  
+[[form - описание формы|source mode form]],  
+[[menu - описание меню|source mode menu]],  
+[[math|source mode math]] - формат описания формул, допускающий обмен с TeX, MathML  
+[[game|source mode game]] - [алгоритмы игр](https://github.com/palexisru/xna_noosphere_rus/wiki/pl2-script) - [[PL/2 script|pl2 script]],  
+[[table|source mode table]] - таблицы - перечисление однообразных данных,  
+[[tree|source mode tree]] - иерархические деревья - иерархические данные однородной структуры,  
+[[sql|source mode sql]],  
+[[html|source mode html]].
 
 начало вставки кода обозначается ключевым словом [[meta|source meta]] (мета) в первой позиции строки
 
