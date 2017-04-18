@@ -1,27 +1,27 @@
-meta source="table" name="&lt;имя раздела для обращения из программы&gt;"  
+source mode="table" name="&lt;имя раздела для обращения из программы&gt;"  
 
 ...
 
-/meta
+/source
 
 Таблица содержит данные для инициализации объектов указанной структуры в форме с указанием имени или в порядке указанных столбцов.
 
-Раздел содержится в [[файле исходного текста|file source]] и выделяется ключевым словом [[meta|source meta]]
+Раздел содержится в [[файле исходного текста|file source]] и выделяется ключевым словом [[source]]
 
 примеры таблиц:
 
-    meta source="table" name="example1"
+    source mode="table" name="example1"
         <class> columns(column_1, column_2, column_3){ 
             {value_11, value_12, value_13},
             {value_21, value_22, value_23} 
         }
-    /meta
+    /source
 
 или
 
-    meta source="table" name="example2"
+    source mode="table" name="example2"
         <class> { 
             {column_1 = value_11, column_2 = value_12, column_3 = value_13},
             {column_1 = value_21, column_2 = value_22, column_3 = value_23} 
         }
-    /meta
+    /source
