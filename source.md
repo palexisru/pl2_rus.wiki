@@ -1,11 +1,11 @@
-Оператор начала блока исходного файла.
+Оператор начала блока файла исходного текста.
 
-Программа вставляется в текст [[файла исходного текста|file source]] с помощью оператора **meta**, имеющего параметры
+Программа вставляется в текст [[файла исходного текста|file source]] с помощью оператора **source**, имеющего параметры
 
-* [[source|meta option source]]="<название вида кода>" 
-* [[name|meta option name]]="<уникальное имя раздела в файле>"
-* [[version|meta option version]]="<версия[.подверсия[.реализация[.сборка] ] ]>"
-* [[enabled|meta option enabled]]="true|false"
+* [[mode|source option mode]]="<название вида кода>" 
+* [[name|source option name]]="<уникальное имя раздела в файле>"
+* [[version|source option version]]="<версия[.подверсия[.реализация[.сборка] ] ]>"
+* [[enabled|source option enabled]]="true|false"
 
 Пример:
 
@@ -18,11 +18,11 @@
 
     пример занесения текста в переменную класса source
 
-    meta source="text" name="example_3_text"
+    source mode="text" name="example_3_text"
     Здравствуй, мир!
-    /meta
+    /source
  
-    meta source="pl2" name="example3"
+    source mode="pl2" name="example3"
         using user.OS.IO;
         namespace start
         {
@@ -40,4 +40,4 @@
             }
         }
 
-    /meta
+    /source
