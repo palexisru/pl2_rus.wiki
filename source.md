@@ -3,6 +3,7 @@
 Программа вставляется в текст [[файла исходного текста|file source]] с помощью оператора **source**, имеющего параметры
 
 * [[mode|source option mode]]="<название вида кода>" 
+* [[codepage|source option codepage]]
 * [[name|source option name]]="<уникальное имя раздела в файле>"
 * [[version|source option version]]="<версия[.подверсия[.реализация[.сборка] ] ]>"
 * [[enabled|source option enabled]]="true|false"
