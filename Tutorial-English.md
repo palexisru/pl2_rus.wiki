@@ -4,10 +4,10 @@
 ### File structure
 File is a simple text file (with **.pl2** extension)  
 
-The program section begins from the **[[meta|source meta]]** tag at first position of line, and ends with **/meta** tag at first position of line.
+The program section begins from the **[[source|source meta]]** tag at first position of line, and ends with **/source** tag at first position of line.
 
-**meta** keyword have a attribute:    
-source: **source**="&lt;type&gt;"  
+**source** keyword have a attribute:    
+mode: **mode**="&lt;type&gt;"  
 where **_type_** are  
 * **[[pl2|source meta pl2]]** - PL/2 source code  
 * **[[text|source meta text]]** - text as a strings with system line breaks  
