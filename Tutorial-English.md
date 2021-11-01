@@ -27,12 +27,12 @@ Every structure [[indent|pl2 syntax indent]] have 4 space
 Continue operator to next line - 3 or more space from block start position
 
 ### Hallo world
-\\...\\ - [[identifier comment|pl2 comment identifier]] start and end simbol  
+/%...%/ - [[identifier comment|pl2 comment identifier]] start and end simbol  
 // - to end of line comment  
 /* ... \*/ - block [[comment|pl2 comment]]  
 if [[keyword|pl2 keyword]] **program** used, code plase in **default.Default.Main()** static method 
 
-    meta source="pl2" name="example2"
+    source mode="pl2" name="example2"
         using user.OS.IO; // using OS Console interface
 
         program /* static Main() method in Default class from default namespace */
@@ -40,4 +40,4 @@ if [[keyword|pl2 keyword]] **program** used, code plase in **default.Default.Mai
         {&
             Console.write_line("Hallo, world!");
         &}
-    /meta
+    /source
