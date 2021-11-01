@@ -36,7 +36,7 @@ if [[keyword|pl2 keyword]] **program** used, code plase in **default.Default.Mai
         using user.OS.IO; // using OS Console interface
 
         program /* static Main() method in Default class from default namespace */
-           (String arguments[] \execution time command line parameters\ )
+           (String arguments[] /%execution time command line parameters%/ )
         {&
             Console.write_line("Hallo, world!");
         &}
