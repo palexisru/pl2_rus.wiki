@@ -1,4 +1,4 @@
-Программа на [[PL/2|pl2]] хранится в [[файле|file source]] в разделе [[meta source="pl2"|source meta pl2]].
+Программа на [[PL/2|pl2]] хранится в [[файле|file source]] в разделе [[source mode="pl2"|source mode pl2]].
 
 * [[операторы|pl2 operator]]
 * [[скобки|pl2 syntax brackets]]
