@@ -1,6 +1,6 @@
 [[Домашняя/Home|Home]]  
 [[PL/2 Ӧшкамӧшка/Presentation|pl2]]  
 [[Оглавление/Contents|Contents]]  
-[[Обучение/Tutorial|Tutorial]]  
+[[Введение/Tutorial|Tutorial]]  
 [[Стили программирования/Styles|Programming style]]  
 [[Список обсуждений/Discussion|Discussion list]]  
