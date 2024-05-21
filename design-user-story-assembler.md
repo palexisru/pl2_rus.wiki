@@ -7,7 +7,7 @@ p.BX := P2 // второй параметр в BX
 p.AX += p.BX // в AX сумма  
 R := p.AX    // в R сумма  
 p.CMP_0 p.AX // сравнение AX с 0  
-ЕСЛИ p.flag.GT ::= RBX // больше - на метку RBX  
+ЕСЛИ p.flag.GT ::= RBX // больше 0 - на метку RBX  
 R :=p.BX  // иначе в R значение BX  
 RBX:  
 RETURN // выход
