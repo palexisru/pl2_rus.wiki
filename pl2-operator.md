@@ -1,6 +1,6 @@
 выделяется несколько групп операторов:
 
-* [[операторы данных|pl2 operator data]]
+* [[операторы данных|pl2 operator sequence]]
 * [[операторы сравнения|pl2 operator compare]]
 * [[операторы присваивания|pl2 operator assign]]
 * [[арифметические операторы|pl2 operator arithmetics]]
