@@ -2,5 +2,5 @@
 [[PL/2 Ӧшкамӧшка|pl2]]  
 [[Discussion list]]  
 [[Tutorial]]  
-[[programming style]]  
-[[file source]]  
+[[Contests]]  
+[[Programming style]]  
