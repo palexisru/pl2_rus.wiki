@@ -1,0 +1,8 @@
+## Карта пользовательских историй
+
+Программа:  
+[[design user story assembler]]  
+[[design user story structural]]  
+[[design user story logical]]  
+[[design user story object]]  
+[[design user story functional]]  
