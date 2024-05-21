@@ -1,6 +1,6 @@
 Оператор начала блока файла исходного текста.
 
-Программа вставляется в текст [[файла исходного текста|file source]] с помощью оператора **source**, имеющего параметры
+Программа вставляется в текст [[файла исходного текста|file source]] с помощью оператора **&lt;code&gt;**, имеющего параметры
 
 * [[mode|source option mode]]="<название вида кода>" 
 * [[codepage|source option codepage]]="<название кодовой страницы>"
@@ -19,20 +19,20 @@
 
     пример занесения текста в переменную класса source
 
-    source mode="text" name="example_3_text"
+    &lt;code mode="text" name="example_3_text"&gt;
     Здравствуй, мир!
-    /source
+    &lt;/code"&gt;
  
-    source mode="pl2" name="example3"
+    &lt;code mode="pl2" name="example3"&gt;
         using user.OS.IO;
-        namespace start
+        context start
         {
             class Example3 \ пример Hallo, world \
             {
                 String example_text := source["example_3_text"].text; // получаем строку исходников в переменную
 
                 static void main \ основная функция исполнения \
-                   ( string aruments \ одномерный массив строк после имени исполняемого файла при запуске программы \
+                   ( string arguments \ одномерный массив строк после имени исполняемого файла при запуске программы \
                                []
                    )
                 {
@@ -41,4 +41,4 @@
             }
         }
 
-    /source
+    &lt;/code&gt;
