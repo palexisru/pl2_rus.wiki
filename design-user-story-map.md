@@ -2,6 +2,7 @@
 
 Программа:  
 [[design user story assembler]]  
+[[design user story tuple]]  
 [[design user story structural]]  
 [[design user story logical]]  
 [[design user story object]]  
