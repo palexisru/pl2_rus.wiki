@@ -19,11 +19,7 @@
 
     пример занесения текста в переменную класса source
 
-    &lt;code mode="text" name="example_3_text"&gt;
-    Здравствуй, мир!
-    &lt;/code"&gt;
- 
-    &lt;code mode="pl2" name="example3"&gt;
+    <code mode="pl2" name="example3">
         using user.OS.IO;
         context start
         {
@@ -41,4 +37,4 @@
             }
         }
 
-    &lt;/code&gt;
+    </code>
