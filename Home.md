@@ -1,4 +1,4 @@
-Welcome to the pl2_rus ( PL/2 Rainbow - programming language for education ) wiki!
+elcome to the pl2_rus ( PL/2 Rainbow - programming language for education ) wiki!
 
 [[PL/2 introduction|Tutorial]]. [[Discussion list]]. English LiveJournal community [http://pl2-en.livejournal.com/](http://pl2-en.livejournal.com/). 
 
@@ -6,7 +6,7 @@ Translation from national language to language support http://github.com/palexis
 
 Sorry, main documentation language for this project - Russian. But it won't prevent you to make the translation into any language. For example, use http://www.online-translator.com/
 
-Предварительное описание языка на Хабрахабре [http://habrahabr.ru/post/219419/](http://habrahabr.ru/post/219419/)  
+Предварительное описание языка на Хабрахабре [http://habr.com/post/219419/](http://habr.com/post/219419/)  
 
 Сообщество ЖЖ на русском [http://pl2-rainbow.livejournal.com/](http://pl2-rainbow.livejournal.com/)  
 Группа учебного языка программирования [ВКонтакте](https://vk.com/club_pl2)  
