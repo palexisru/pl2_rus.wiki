@@ -5,3 +5,5 @@
 [[Классы|contents classes]]
 
 [[Расширения|contents extent]]
+
+[[Операторы|contents operators]]
