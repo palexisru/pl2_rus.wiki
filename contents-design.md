@@ -1,8 +1,8 @@
 ## Разработка
 
-[[design user map]]  
-[[design level]]  
-[[design structural]]  
-[[design objected]]  
-[[design logical]]  
-[[design pattern]]  
+[[Карта пользовательских историй|design user story map]]  
+[[Уровень разработки|design level]]  
+[[Структурное программирование|design structural]]  
+[[Объектно-ориентированное программирование|design objected]]  
+[[Логическое программирование|design logical]]  
+[[Шаблоны проектирования|design pattern]]  
