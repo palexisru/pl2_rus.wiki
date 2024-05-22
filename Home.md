@@ -4,7 +4,7 @@ Welcome to the pl2_rus ( PL/2 Rainbow - programming language for education ) wik
 
 Translation from national language to language support http://github.com/palexisru/pl2_international/wiki/
 
-Sorry, main documentation language for this project - Russian. But it won't prevent you to make the translation into any language. For example, use http://www.online-translator.com/
+Sorry, main documentation language for this project - **Russian**. But it won't prevent you to make the translation into any language. For example, use http://www.online-translator.com/
 
 ***
 
