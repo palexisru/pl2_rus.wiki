@@ -5,7 +5,7 @@
 [[pl2lex|source mode pl2lex]] - лексический анализатор исходных текстов для [[pl2cc]],  
 [[pl2cc|source mode pl2cc]] - компилятор компиляторов [[pl2cc]],  
 [[solution - сложное программное решение |source mode solution]],  
-[[package - проект из нескольких исходных файлов |source mode package]],  
+[[package - проект из нескольких файлов исходного кода|source mode package]],  
 [[text - многострочный текст |source mode text]],  
 [[form - описание формы|source mode form]],  
 [[menu - описание меню|source mode menu]],  
