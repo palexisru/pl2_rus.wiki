@@ -9,7 +9,7 @@
         ...
     }
 
-decision и [[case|pl2 operator decision case]] выполнение при исполнении одного из условий и блок при не выполнении ни одного из условий
+[[decision|pl2 operator decision]] и [[case|pl2 operator case]] выполнение при исполнении одного из условий и блок при не выполнении ни одного из условий
 
     decision{
         case <условие1>:
